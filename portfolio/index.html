@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f1efe9" />
+    <meta
+      name="description"
+      content="Portfolio of Dandempally Bharath — developer, freelancer, and digital creator."
+    />
+    <title>Bharath Dandempally | Developer & Digital Creator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="inspired.css" />
+  </head>
+  <body>
+    <nav class="nav" aria-label="Main navigation">
+      <button class="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">
+        <span class="menu-lines"><i></i><i></i></span><span>Menu</span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#services">Doors</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-right">
+        <div class="local-time"><span>Hyderabad time</span><strong id="local-time">--:--</strong></div>
+        <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch theme">
+          <span class="theme-cord"></span><span class="theme-knob"></span>
+        </button>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <div class="availability reveal">
+            <span class="status-dot"></span>
+            Independent freelancer
+          </div>
+          <h1 class="reveal">
+            Hi, I’m Bharath.<br />
+            <span class="role-line">I am a <span class="role-word" id="role-word">developer</span>.</span>
+          </h1>
+          <p class="hero-description reveal">
+            I build useful digital experiences, connected ideas, and creative work — from Hyderabad,
+            for people everywhere.
+          </p>
+          <div class="hero-actions reveal">
+            <button class="button button-primary" type="button" id="hire-me-trigger" aria-haspopup="dialog">Hire me <span>↗</span></button>
+            <a class="button button-ghost" href="#services">Explore my skills <span>↓</span></a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" id="portrait-stage">
+          <div class="portrait-card">
+            <img src="assets/portrait.png" alt="Portrait of Dandempally Bharath" />
+          </div>
+          <div class="portrait-caption">
+            <span>Portrait / 01</span>
+            <span>Hyderabad, India</span>
+          </div>
+        </div>
+
+        <div class="hero-index" aria-hidden="true">
+          <span>Scroll to explore</span><b>↓</b>
+        </div>
+      </section>
+
+      <dialog class="hire-dialog" id="hire-dialog" aria-labelledby="hire-dialog-title">
+        <form class="hire-form" id="hire-form" action="https://formsubmit.co/bharathdandempally42@gmail.com" method="POST">
+          <button class="hire-dialog-close" type="button" aria-label="Close">×</button>
+          <input type="hidden" name="_subject" value="New portfolio project inquiry" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_replyto" />
+          <input type="hidden" name="services" />
+          <input class="hire-honeypot" type="text" name="_honey" tabindex="-1" autocomplete="off" />
+          <span class="eyebrow">LET’S WORK TOGETHER</span>
+          <h2 id="hire-dialog-title">What do you need?</h2>
+          <fieldset class="hire-options" aria-describedby="hire-error">
+            <legend>Choose any that apply</legend>
+            <label><input type="checkbox" name="service-choice" value="Website or web app" /> <span>Website or web app</span></label>
+            <label><input type="checkbox" name="service-choice" value="iOS or mobile app" /> <span>iOS or mobile app</span></label>
+            <label><input type="checkbox" name="service-choice" value="AI video Generation" /> <span>AI video Generation</span></label>
+            <label><input type="checkbox" name="service-choice" value="Video editing" /> <span>Video editing</span></label>
+            <label><input type="checkbox" name="service-choice" value="UI/UX design for a product" /> <span>UI/UX design for a product</span></label>
+          </fieldset>
+          <p class="hire-error" id="hire-error" role="alert" hidden>Please select at least one option.</p>
+          <p class="hire-status" id="hire-status" role="status" aria-live="polite" hidden></p>
+          <div class="hire-details">
+            <label class="hire-field">
+              <span>Your name</span>
+              <input type="text" name="name" autocomplete="name" required />
+            </label>
+            <label class="hire-field">
+              <span>Your email</span>
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label class="hire-field">
+              <span>Tell me a little about the project</span>
+              <textarea name="message" rows="3" required></textarea>
+            </label>
+          </div>
+          <button class="hire-submit" type="submit">Send inquiry <span aria-hidden="true">↗</span></button>
+        </form>
+      </dialog>
+
+      <section class="section services" id="services">
+        <div class="section-heading reveal">
+          <span class="eyebrow">01 / PICK A DOOR</span>
+          <h2>My work, one door <em>per skill.</em></h2>
+        </div>
+        <div class="service-grid">
+          <button class="service-card reveal" type="button" aria-label="Web Developer" aria-expanded="false" aria-controls="door-detail" data-door="web">
+            <span class="door-art door-web" aria-hidden="true">
+              <span class="door-plaque">Web Developer</span>
+              <span class="door-handle"><i></i></span>
+            </span>
+            <span class="door-description">Web development — responsive interfaces and full-stack applications. Contact me.</span>
+          </button>
+          <button class="service-card reveal" type="button" aria-label="App Developer" aria-expanded="false" aria-controls="door-detail" data-door="app">
+            <span class="door-art door-iot" aria-hidden="true">
+              <span class="door-plaque">App Developer</span>
+              <span class="door-handle"><i></i></span>
+            </span>
+            <span class="door-description">App development — connected software and useful digital applications. Contact me.</span>
+          </button>
+          <button class="service-card reveal" type="button" aria-label="Things I’ve Built" aria-expanded="false" aria-controls="door-detail" data-door="built">
+            <span class="door-art door-freelance" aria-hidden="true">
+              <span class="door-plaque">Things I’ve Built</span>
+              <span class="door-handle"><i></i></span>
+            </span>
+            <span class="door-description">Contact me to discuss what I can build for you.</span>
+          </button>
+          <button class="service-card reveal" type="button" aria-label="Digital Creator" aria-expanded="false" aria-controls="door-detail" data-door="creator">
+            <span class="door-art door-creative" aria-hidden="true">
+              <span class="door-plaque">Digital Creator</span>
+              <span class="door-handle"><i></i></span>
+            </span>
+            <span class="door-description">Digital creator — thoughtful digital concepts and creative work.</span>
+          </button>
+          <div class="door-detail" id="door-detail" aria-live="polite" aria-hidden="true">
+            <div class="door-detail-inner">
+              <span class="door-detail-kicker"></span>
+              <h3></h3>
+              <p></p>
+              <ul></ul>
+              <a href="#contact">Let’s talk <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="marquee" aria-label="Skills">
+        <div class="marquee-track">
+          <span>PYTHON</span><b>✦</b><span>HTML</span><b>✦</b><span>CSS</span><b>✦</b>
+          <span>JAVASCRIPT</span><b>✦</b><span>SQL</span><b>✦</b><span>FLASK</span><b>✦</b>
+          <span>REACT</span><b>✦</b><span>IoT</span><b>✦</b>
+          <span>PYTHON</span><b>✦</b><span>HTML</span><b>✦</b><span>CSS</span><b>✦</b>
+          <span>JAVASCRIPT</span><b>✦</b><span>SQL</span><b>✦</b><span>FLASK</span><b>✦</b>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading reveal">
+          <span class="eyebrow">02 / A LITTLE ABOUT ME</span>
+          <h2>Curiosity makes <em>things happen.</em></h2>
+        </div>
+        <div class="about-grid">
+          <p class="about-lead reveal">
+            A developer, freelancer, and digital creator who likes making ideas real.
+          </p>
+          <div class="about-details reveal">
+            <p>
+              I’m a Computer Science Engineering student at Anurag University, with experience across
+              full-stack development, machine learning, embedded systems, and real-time IoT solutions.
+              I enjoy moving between code and creativity to build work that feels useful and considered.
+            </p>
+            <div class="facts">
+              <div><strong>’26</strong><span>B.Tech, Computer Science</span></div>
+              <div><strong>HYD</strong><span>Based in Hyderabad, India</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-orb"></div>
+        <div class="contact-inner reveal">
+          <span class="eyebrow">03 / GET IN TOUCH</span>
+          <h2>Have an idea?<br /><em>Let’s make it real.</em></h2>
+          <a class="contact-link" href="mailto:bharathdandempally42@gmail.com">
+            bharathdandempally42@gmail.com <span>↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#home"><span class="brand-mark">B</span><span>Bharath.</span></a>
+      <p>© 2026 Dandempally Bharath</p>
+      <div class="footer-links">
+        <a href="tel:+919014937404">+91 9014937404</a>
+        <a href="mailto:bharathdandempally42@gmail.com">Email</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="inspired.js"></script>
+  </body>
+</html>
